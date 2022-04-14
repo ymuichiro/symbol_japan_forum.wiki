@@ -5,10 +5,6 @@ Symbolの送金は軽量で早く、手数料も安価です。スマホやパ�
 東京都千代田区神田紺屋町46
 TEL：03-3526-0710
 
-<div>
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.349523971785!2d139.77100541543763!3d35.69301553693257!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188eaa068eedb7%3A0x82b9b7cfd82fb1a2!2z5oeQ55-z5Ymy54O5IOi8nSAo44GN44KJ44KKKQ!5e0!3m2!1sja!2sjp!4v1649950815365!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-<div>
-
 ### [キッチンカーお弁当（ちょめじ）](https://twitter.com/ch0meji/status/1510797328432926721)
 水曜日 東京都渋谷区神泉町9-8
 木曜日 東京都渋谷区宇田川町41
