@@ -1,1 +1,2 @@
-Welcome to the symbol_japan_forum wiki!
+執筆者募集中
+フルオンチェーンの魅力やNFTの発行方法をどなたかご紹介いただきたく...
