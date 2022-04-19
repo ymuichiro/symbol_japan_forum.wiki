@@ -14,4 +14,5 @@ https://docs.symbol.dev/ja/handbook/ja/vision.html
 
 ## Symbolの将来性は？
 既に以下の記事で十二分に語られている為、ここではリンクするのみとします
+
 https://www.cryptostream.jp/nem-symbol-11794/
