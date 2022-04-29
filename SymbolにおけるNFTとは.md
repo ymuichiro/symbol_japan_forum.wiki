@@ -1,5 +1,6 @@
 # NFTの定義
 コミュニティにてまずNFTの定義をディスカッションしました。 NFTとは NON-FUNGIBLE TOKEN です。昨今はアートやミュージックとセットになっているケースがあります。これは NFTアートやNFTミュージックと呼び、NFTそのものとは分けて考えます。NFTはトークンであり、アートやミュージックはそのトークンにリンクされたデータとなります。よって NFTはトークンの一種である、を前提の定義とします。
+
 参考） [https://github.com/ymuichiro/symbol_japan_forum/issues/2#issuecomment-1111770961](https://github.com/ymuichiro/symbol_japan_forum/issues/2#issuecomment-1111770961)
 
 # SymbolにおけるNFTとは
