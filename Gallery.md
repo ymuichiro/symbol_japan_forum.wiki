@@ -11,6 +11,8 @@
 | 作者（文字） | [nem奈々](https://twitter.com/nem_symbol7)
 | 作者（ロゴ） | [koooo](https://twitter.com/DJ_kooooo)
 | 作者（体裁） | [トレスト](https://twitter.com/TrendStream)
+| 下絵作成 | [ふぁー](https://twitter.com/faunsu19000)
+|　エンドースメント協力 | [kotopapa8](https://twitter.com/kotopapa8) |
 
 <img
  src="https://user-images.githubusercontent.com/47295014/165896324-a467572c-c1bd-4fb0-b7eb-5e7a6cbcf777.png"
