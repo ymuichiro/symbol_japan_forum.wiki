@@ -44,6 +44,16 @@
 
 ![](https://user-images.githubusercontent.com/47295014/165899675-eea75504-b487-46f9-8958-bb09786b9c92.gif)
 
+## The Power of BlockChain for All 
+
+|  Platform  |  情報提供募集  |
+| ---- | ---- |
+| URL | 情報提供募集 |
+| 作者 | [トレスト](https://twitter.com/TrendStream)
+
+![image](https://user-images.githubusercontent.com/47295014/166855738-e9cbff20-e93c-4503-b70d-f243a1a5f0da.png)
+
+
 ## [OTASUKE NFT PROJECT]#1
 
 |  Platform  |  COMSA  |
